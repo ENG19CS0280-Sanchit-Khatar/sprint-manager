@@ -1,0 +1,94 @@
+/* ===== Header container ===== */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+
+  height: 56px;
+  padding: 0 16px;
+
+  background-color: #0f172a; /* dark header */
+  color: #e5e7eb;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+/* ===== Left section ===== */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.project-name {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* ===== Center section ===== */
+.header-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header-stages {
+  display: flex;
+  gap: 20px;
+}
+
+.header-stage {
+  font-size: 14px;
+  text-decoration: none;
+  color: #cbd5f5;
+  cursor: pointer;
+}
+
+.header-stage:hover {
+  color: #ffffff;
+}
+
+.header-stage.active {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ===== Right section ===== */
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.logout-btn {
+  background: #1f2933;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #374151;
+}
+
+/* ===== Layout ===== */
+.app-layout {
+  min-height: 100vh;
+  background-color: #111827;
+}
+
+.app-content {
+  padding: 16px;
+  flex: 1;
+  width: 100%;
+}
+.app-body {
+  flex: 1;
+  display: flex;
+  min-height: 0; /* critical */
+}
+
