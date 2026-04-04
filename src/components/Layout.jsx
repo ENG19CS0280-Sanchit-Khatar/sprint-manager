@@ -1,6 +1,6 @@
-import Header from "./Header/Header";
-import Sidebar from "./Sidebar/Sidebar";
-import "./Header/Header.css";
+import Header from './Header/Header';
+import Sidebar from './Sidebar/Sidebar';
+import './Header/Header.css';
 
 export default function Layout({ children }) {
   return (

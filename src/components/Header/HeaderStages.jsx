@@ -1,16 +1,16 @@
-import { NavLink, useParams } from "react-router-dom";
+import { NavLink, useParams } from 'react-router-dom';
 
 const STAGES = [
-  { key: "backlog", label: "Backlog" },
-  { key: "board", label: "Board" },
-  { key: "sprints", label: "Sprints" },
+  { key: 'backlog', label: 'Backlog' },
+  { key: 'Board', label: 'Board' },
+  { key: 'sprints', label: 'Sprints' },
 ];
 
 export default function HeaderStages() {
   const { projectId } = useParams();
 
   const linkClass = ({ isActive }) =>
-    `header-stage${isActive ? " active" : ""}`;
+    `header-stage${isActive ? ' active' : ''}`;
 
   return (
     <nav className="header-stages">

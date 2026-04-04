@@ -1,9 +1,9 @@
-import { useNavigate } from "react-router-dom";
-import { Container, List, ListItemButton, Typography } from "@mui/material";
+import { useNavigate } from 'react-router-dom';
+import { Container, List, ListItemButton, Typography } from '@mui/material';
 
 const dummyProjects = [
-  { id: "1", name: "Sprint Manager" },
-  { id: "2", name: "AI Dashboard" },
+  { id: '1', name: 'Sprint Manager' },
+  { id: '2', name: 'AI Dashboard' },
 ];
 
 export default function ProjectsPage() {

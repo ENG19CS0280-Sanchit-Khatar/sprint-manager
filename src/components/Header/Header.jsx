@@ -1,8 +1,8 @@
-import HeaderStages from "./HeaderStages";
-import HeaderActions from "./HeaderActions";
-import "./Header.css";
+import HeaderStages from './HeaderStages';
+import HeaderActions from './HeaderActions';
+import './Header.css';
 
-export default function Header({ projectName = "Sprint Manager" }) {
+export default function Header({ projectName = 'Sprint Manager' }) {
   return (
     <header className="app-header">
       <div className="header-left">

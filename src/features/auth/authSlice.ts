@@ -1,5 +1,5 @@
-import { createSlice } from "@reduxjs/toolkit";
-import type { PayloadAction } from "@reduxjs/toolkit";
+import { createSlice } from '@reduxjs/toolkit';
+import type { PayloadAction } from '@reduxjs/toolkit';
 
 export interface User {
   id: string;
@@ -10,23 +10,23 @@ interface AuthState {
   user: User | null;
 }
 
-const savedUser = localStorage.getItem("user");
+const savedUser = localStorage.getItem('user');
 
 const initialState: AuthState = {
   user: savedUser ? JSON.parse(savedUser) : null,
 };
 
 const authSlice = createSlice({
-  name: "auth",
+  name: 'auth',
   initialState,
   reducers: {
     login: (state, action: PayloadAction<User>) => {
       state.user = action.payload;
-      localStorage.setItem("user", JSON.stringify(action.payload));
+      localStorage.setItem('user', JSON.stringify(action.payload));
     },
     logout: (state) => {
       state.user = null;
-      localStorage.removeItem("user");
+      localStorage.removeItem('user');
     },
   },
 });

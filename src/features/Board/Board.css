@@ -1,0 +1,132 @@
+.Board-page {
+  padding: 16px;
+}
+
+.Board-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 16px 0 20px;
+}
+
+.Board-summary-card {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.Board-summary-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #475569;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.Board-summary-coverage,
+.Board-summary-statuses {
+  grid-column: span 2;
+}
+
+.Board-summary-status-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.Board-summary-status-item {
+  font-size: 12px;
+  color: #334155;
+  background: #e2e8f0;
+  border-radius: 999px;
+  padding: 4px 8px;
+}
+
+.Board-grid {
+  display: grid;
+  grid-template-columns: 160px repeat(5, 1fr);
+  gap: 8px;
+}
+
+.Board-header-row,
+.Board-swimlane {
+  display: contents;
+}
+
+.Board-header-cell {
+  font-weight: 600;
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.Board-header-assignee {
+  border-bottom: none;
+}
+
+.Board-assignee {
+  padding: 8px;
+  font-weight: 600;
+  /* background: #f8fafc; */
+}
+
+.Board-cell {
+  min-height: 64px;
+  padding: 6px;
+  border: 1px dashed #e5e7eb;
+  background: #ffffff;
+}
+
+.Board-empty {
+  color: #9ca3af;
+  font-size: 12px;
+  text-align: center;
+}
+
+.Board-card {
+  background: #0f172a;
+  color: #e5e7eb;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 6px;
+}
+
+.Board-card-title {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.Board-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.badge {
+  background: #1e293b;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.Board-card-chip {
+  background: #1e293b;
+  color: #cbd5e1;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.Board-card-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.duration {
+  color: #94a3b8;
+}
